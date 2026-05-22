@@ -8,6 +8,20 @@
       "when": 1767592965691,
       "tag": "0000_dusty_morg",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1779372600585,
+      "tag": "0001_nice_shadowcat",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1779412518027,
+      "tag": "0002_striped_runaways",
+      "breakpoints": true
     }
   ]
 }

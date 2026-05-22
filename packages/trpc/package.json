@@ -5,11 +5,16 @@
   "devDependencies": {
     "@repo/eslint-config": "workspace:*",
     "@repo/typescript-config": "workspace:*",
+    "@types/express": "^5.0.6",
+    "@types/express-serve-static-core": "^5.0.6",
+    "@types/qs": "^6.9.18",
     "dotenv-cli": "^11.0.0",
     "typescript": "^5.9.3"
   },
   "dependencies": {
+    "@repo/schemas": "workspace:*",
     "@repo/services": "workspace:*",
+    "@repo/database": "workspace:*",
     "@trpc/client": "^11.8.1",
     "@trpc/server": "^11.8.1",
     "trpc-to-openapi": "^3.1.0",

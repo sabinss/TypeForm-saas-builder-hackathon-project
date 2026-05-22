@@ -1,7 +1,5 @@
-import "dotenv/config";
-import { drizzle } from "drizzle-orm/node-postgres";
-import { env } from "./env";
-
-export const db = drizzle(env.DATABASE_URL);
+export { db } from "./db";
+export { db as default } from "./db";
 export * from "drizzle-orm";
-export default db;
+
+export * from "./repositories";
